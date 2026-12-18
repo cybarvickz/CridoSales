@@ -461,6 +461,12 @@
 
     const searchInput = $("searchHistory");
     const query = searchInput ? searchInput.value.trim() : "";
+    const jumpInput = $("jumpDate");
+
+    if (jumpInput && !query && jumpInput.value !== historyDate) {
+      jumpInput.value = historyDate;
+    }
+
     let daySales;
 
     if (query) {

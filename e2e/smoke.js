@@ -219,7 +219,10 @@ async function main() {
   assert.ok(csv.includes("Groundnut"));
   assert.ok(csv.includes("Amina"));
 
-  // Undo restore
+  // Undo snapshot persists across reload
+  await page.reload({ waitUntil: "networkidle" });
+  await page.waitForFunction(() => document.querySelector("#totalOwed").textContent.includes("1,700"));
+  assert.equal(await page.isVisible("#undoRestoreButton"), true);
   await page.click('#undoRestoreButton[data-action="undo-restore"]');
   await page.waitForSelector("#confirmModal.open");
   await page.click("#confirmOkButton");
