@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="CridoSales">
+  <rect width="512" height="512" fill="#0a3d2e"/>
+  <g fill="#f6efe1">
+    <rect x="123" y="256" width="61" height="113" rx="30"/>
+    <rect x="225" y="205" width="61" height="164" rx="30"/>
+    <rect x="328" y="154" width="61" height="215" rx="30"/>
+  </g>
+  <circle cx="379" cy="143" r="44" fill="#f59e0b"/>
+</svg>
