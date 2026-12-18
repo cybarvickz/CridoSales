@@ -715,6 +715,7 @@
     normalizeSale: normalizeSale,
     normalizePayment: normalizePayment,
     normalizeBusiness: normalizeBusiness,
+    normalizeName: normalizeName,
     getCustomerCredit: getCustomerCredit,
     getCustomerPaid: getCustomerPaid,
     getCustomerBalance: getCustomerBalance,
